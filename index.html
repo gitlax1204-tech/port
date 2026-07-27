@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sriram S | Portfolio</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head> 
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="navbar-header">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-accent">&lt;</span>Sriram<span class="logo-accent">.S &gt;</span>
+      </a>
+      <nav class="nav-links-wrapper">
+        <ul class="nav-links">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle dark mode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button class="mobile-nav-toggle" aria-label="Toggle navigation menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-bg-glow"></div>
+      <div class="section-container hero-container">
+        <div class="hero-content">
+          <span class="hero-welcome"><i class="fa-solid fa-hand-wave wave-icon"></i> Hello, I'm</span>
+          <h1 class="hero-title">SRIRAM.S</h1>
+          <h2 class="hero-subtitle">
+            <span class="typing-text-prefix">Aspiring </span>
+            <span class="typing-text" id="typed-text"></span>
+          </h2>
+          <p class="hero-description">
+            A passionate computer science student pursuing a Bachelor of Computer Application (BCA). Focused on web technologies, coding, and continuous personal and professional development.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://www.linkedin.com/in/sri-ram-s-499b76340/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:srirams3706@gmail.com" class="social-icon-btn" title="Email">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a href="tel:+919894239704" class="social-icon-btn" title="Phone">
+              <i class="fa-solid fa-phone"></i>
+            </a>
+          </div>
+        </div>
+        <div class="hero-graphics">
+          <div class="glass-avatar-card">
+            <div class="avatar-circle">
+              <!-- Visual abstraction icon for programmer -->
+              <i class="fa-solid fa-laptop-code avatar-placeholder"></i>
+            </div>
+            <div class="avatar-stats">
+              <div class="stat-item">
+                <span class="stat-num">BCA</span>
+                <span class="stat-label">Student</span>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat-item">
+                <span class="stat-num">2026</span>
+                <span class="stat-label">Graduation</span>
+              </div>
+            </div>
+            <div class="avatar-badge">
+              <i class="fa-solid fa-circle-check"></i> Open for opportunities
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-down-indicator">
+        <a href="#about" aria-label="Scroll to About section">
+          <span class="mouse-icon">
+            <span class="wheel"></span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-pre-title">Get to know me</span>
+          <h2 class="section-title">About Me</h2>
+          <div class="section-title-bar"></div>
+        </div>
+        
+        <div class="about-grid">
+          <!-- Career Objective Card -->
+          <div class="objective-card glass-card">
+            <div class="card-icon-wrapper">
+              <i class="fa-solid fa-bullseye"></i>
+            </div>
+            <h3>Career Objective</h3>
+            <p>
+              To start my career in a growing organization where I can use my computer knowledge, keep learning new skills, and develop myself both personally and professionally.
+            </p>
+          </div>
+
+          <!-- Personal Information Card -->
+          <div class="personal-info-card glass-card">
+            <h3>Personal Profile</h3>
+            <div class="info-list">
+              <div class="info-item">
+                <span class="info-label"><i class="fa-regular fa-calendar"></i> Date of Birth:</span>
+                <span class="info-value">03-07-2006</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label"><i class="fa-solid fa-venus-mars"></i> Gender:</span>
+                <span class="info-value">Male</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label"><i class="fa-solid fa-language"></i> Languages:</span>
+                <span class="info-value">English, Tamil</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label"><i class="fa-solid fa-location-dot"></i> Address:</span>
+                <span class="info-value">S.F.No 40/20, PalanigoundenPudur, East Thottam, Kinathukadavu Taluk, Coimbatore, TN - 642001</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-pre-title">My Academic Path</span>
+          <h2 class="section-title">Education</h2>
+          <div class="section-title-bar"></div>
+        </div>
+
+        <div class="timeline">
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item timeline-ongoing">
+            <div class="timeline-dot">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-duration">2023 - 2026 (Expected)</span>
+              <h3>Bachelor of Computer Application (BCA)</h3>
+              <p class="timeline-institution">Nallamuthu Gounder Mahalingam College of Arts and Science</p>
+              <p class="timeline-details">Affiliated to Bharathiyar University. Developing core foundations in computer applications, programming paradigms, and software development methodologies.</p>
+              <span class="ongoing-badge"><i class="fa-solid fa-spinner fa-spin"></i> Pursuing</span>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item">
+            <div class="timeline-dot">
+              <i class="fa-solid fa-school"></i>
+            </div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-duration">Completed in 2023</span>
+              <h3>Higher Secondary Certificate (HSC)</h3>
+              <p class="timeline-institution">Akchaya Academy Matric. Higher Secondary School</p>
+              <p class="timeline-details">Completed core secondary education with a science/computer focus, building the analytical groundwork for further technical studies.</p>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3 -->
+          <div class="timeline-item">
+            <div class="timeline-dot">
+              <i class="fa-solid fa-book-open"></i>
+            </div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-duration">Completed in 2021</span>
+              <h3>Secondary School Certificate (SSLC)</h3>
+              <p class="timeline-institution">Shree Ganga Matric. Higher Secondary School</p>
+              <p class="timeline-details">Completed secondary foundation with excellence across core subjects.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-pre-title">What I work with</span>
+          <h2 class="section-title">Skills</h2>
+          <div class="section-title-bar"></div>
+        </div>
+
+        <div class="skills-wrapper">
+          <!-- Technical Skills Column -->
+          <div class="skills-category-box glass-card">
+            <h3 class="category-title"><i class="fa-solid fa-code"></i> Technical Fundamentals</h3>
+            <div class="skills-grid">
+              
+              <!-- Skill Block: HTML -->
+              <div class="skill-card">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-html5 skill-icon html-color"></i> HTML5</span>
+                  <span class="skill-perc">Advanced</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" style="width: 85%;"></div>
+                </div>
+              </div>
+
+              <!-- Skill Block: CSS -->
+              <div class="skill-card">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-css3-alt skill-icon css-color"></i> CSS3</span>
+                  <span class="skill-perc">Intermediate</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" style="width: 75%;"></div>
+                </div>
+              </div>
+
+              <!-- Skill Block: JavaScript -->
+              <div class="skill-card">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-js skill-icon js-color"></i> JavaScript</span>
+                  <span class="skill-perc">Intermediate</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" style="width: 70%;"></div>
+                </div>
+              </div>
+
+              <!-- Skill Block: Python -->
+              <div class="skill-card">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-python skill-icon python-color"></i> Python</span>
+                  <span class="skill-perc">Intermediate</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" style="width: 65%;"></div>
+                </div>
+              </div>
+
+              <!-- Skill Block: Firebase -->
+              <div class="skill-card">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-fire skill-icon firebase-color"></i> Firebase</span>
+                  <span class="skill-perc">Basic-Intermediate</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" style="width: 60%;"></div>
+                </div>
+              </div>
+
+              <!-- Skill Block: Ms Office -->
+              <div class="skill-card">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-regular fa-file-excel skill-icon office-color"></i> MS Office Suite</span>
+                  <span class="skill-perc">Advanced</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" style="width: 80%;"></div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Soft Skills Column -->
+          <div class="skills-category-box glass-card">
+            <h3 class="category-title"><i class="fa-solid fa-heart-pulse"></i> Soft Skills & Values</h3>
+            <div class="soft-skills-grid">
+              <!-- Teamwork -->
+              <div class="soft-skill-pill">
+                <div class="soft-skill-icon">
+                  <i class="fa-solid fa-users"></i>
+                </div>
+                <div class="soft-skill-details">
+                  <h4>Teamwork</h4>
+                  <p>Capable of collaborating smoothly with peers and leveraging collective talents to solve complex challenges.</p>
+                </div>
+              </div>
+
+              <!-- Adaptability -->
+              <div class="soft-skill-pill">
+                <div class="soft-skill-icon">
+                  <i class="fa-solid fa-sliders"></i>
+                </div>
+                <div class="soft-skill-details">
+                  <h4>Adaptability</h4>
+                  <p>Highly flexible in adjusting to new programming frameworks, learning demands, and shifting group projects.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-pre-title">My Created Solutions</span>
+          <h2 class="section-title">Projects</h2>
+          <div class="section-title-bar"></div>
+        </div>
+
+        <div class="projects-container">
+          <!-- Featured Project Card -->
+          <div class="project-featured-card glass-card">
+            <div class="project-img-display">
+              <!-- Visual placeholder for Farm2House project -->
+              <div class="project-mock-img">
+                <div class="mock-header">
+                  <span class="dot-red"></span>
+                  <span class="dot-yellow"></span>
+                  <span class="dot-green"></span>
+                  <span class="mock-url">https://farm2house.local</span>
+                </div>
+                <div class="mock-body">
+                  <i class="fa-solid fa-wheat-awn mock-bg-icon"></i>
+                  <div class="mock-ui">
+                    <div class="mock-sidebar"></div>
+                    <div class="mock-main">
+                      <div class="mock-grid">
+                        <div class="mock-item"></div>
+                        <div class="mock-item"></div>
+                        <div class="mock-item"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="project-content">
+              <div class="project-badges">
+                <span class="badge project-badge-ongoing"><i class="fa-solid fa-spinner fa-spin"></i> Ongoing Development</span>
+                <span class="badge project-badge-web">Web App</span>
+              </div>
+              <h3 class="project-title-name">Farm2House</h3>
+              <h4 class="project-subtitle-desc">Direct Farmer to Customer Selling Platform</h4>
+              <p class="project-desc">
+                Farm2House is a modern web-based application designed to bridge the gap between farmers and end consumers. By eliminating intermediaries and brokers, it allows farmers to list fresh produce directly and gain fairer profits. Customers benefit from direct access to organic products, convenient payment processors, and tracking systems.
+              </p>
+              
+              <div class="project-tech-stack">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Firebase Auth</span>
+                <span class="tech-tag">Cloud Firestore</span>
+              </div>
+
+              <div class="project-features-list">
+                <div class="feat-item"><i class="fa-solid fa-check"></i> Secure authentication for Farmers & Customers</div>
+                <div class="feat-item"><i class="fa-solid fa-check"></i> Simple product listing and store management</div>
+                <div class="feat-item"><i class="fa-solid fa-check"></i> Cart management, payment simulation, and delivery logs</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-pre-title">Verified Qualifications</span>
+          <h2 class="section-title">Certifications</h2>
+          <div class="section-title-bar"></div>
+        </div>
+
+        <div class="certifications-grid">
+          <!-- Cert Card 1 -->
+          <div class="cert-card glass-card">
+            <div class="cert-icon">
+              <i class="fa-solid fa-code-commit"></i>
+            </div>
+            <div class="cert-details">
+              <span class="cert-provider">NPTEL Certificate</span>
+              <h3>Fundamentals of Object Oriented Programming</h3>
+              <p>Acquired strong foundations in object-oriented programming principles including encapsulation, inheritance, polymorphism, and abstraction.</p>
+            </div>
+          </div>
+
+          <!-- Cert Card 2 -->
+          <div class="cert-card glass-card">
+            <div class="cert-icon">
+              <i class="fa-solid fa-database"></i>
+            </div>
+            <div class="cert-details">
+              <span class="cert-provider">Technical Training</span>
+              <h3>RDBMS PostgreSQL Training</h3>
+              <p>Trained in relational database management systems, covering query creation, schema definition, constraints, and data querying syntax.</p>
+            </div>
+          </div>
+
+          <!-- Cert Card 3 -->
+          <div class="cert-card glass-card">
+            <div class="cert-icon">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+            <div class="cert-details">
+              <span class="cert-provider">Value Added Course</span>
+              <h3>Exploring the Core Essence of AI</h3>
+              <p>Explored artificial intelligence concepts, core machine learning methodologies, and application fields of AI in current software ecosystems.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-pre-title">Get in touch</span>
+          <h2 class="section-title">Contact Me</h2>
+          <div class="section-title-bar"></div>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Column -->
+          <div class="contact-info-wrapper">
+            <h3>Let's start a conversation</h3>
+            <p>If you're looking for a dedicated student to join your engineering team, or want to collaborate on web projects, reach out!</p>
+            
+            <div class="contact-methods">
+              <!-- Email Card -->
+              <div class="contact-method-card glass-card">
+                <div class="method-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div class="method-details">
+                  <span>Email Me</span>
+                  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=srirams3706@gmail.com" target="_blank" rel="noopener noreferrer" class="method-value">srirams3706@gmail.com</a>
+                </div>
+                <button class="copy-btn" data-copy="srirams3706@gmail.com" title="Copy email">
+                  <i class="fa-regular fa-copy"></i>
+                </button>
+              </div>
+
+              <!-- Phone Card -->
+              <div class="contact-method-card glass-card">
+                <div class="method-icon"><i class="fa-solid fa-phone"></i></div>
+                <div class="method-details">
+                  <span>Call Me</span>
+                  <a href="tel:+919894239704" class="method-value">+91 9894239704</a>
+                </div>
+                <button class="copy-btn" data-copy="9894239704" title="Copy phone">
+                  <i class="fa-regular fa-copy"></i>
+                </button>
+              </div>
+
+              <!-- WhatsApp Card -->
+              <div class="contact-method-card glass-card">
+                <div class="method-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                <div class="method-details">
+                  <span>WhatsApp Me</span>
+                  <a href="https://wa.me/919894239704" target="_blank" rel="noopener noreferrer" class="method-value">Chat on WhatsApp</a>
+                </div>
+                <a href="https://wa.me/919894239704" target="_blank" rel="noopener noreferrer" class="external-link-btn" title="Open WhatsApp Chat">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+
+              <!-- LinkedIn Card -->
+              <div class="contact-method-card glass-card">
+                <div class="method-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                <div class="method-details">
+                  <span>LinkedIn Profile</span>
+                  <a href="https://www.linkedin.com/in/sri-ram-s-499b76340/" target="_blank" rel="noopener noreferrer" class="method-value">Sriram S</a>
+                </div>
+                <a href="https://www.linkedin.com/in/sri-ram-s-499b76340/" target="_blank" rel="noopener noreferrer" class="external-link-btn" title="Open Link">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Simulation / Declaration -->
+          <div class="contact-form-wrapper glass-card">
+            <h3>Declaration</h3>
+            <p class="declaration-text">
+              "I hereby declare that the above-mentioned information is true and correct to the best of my knowledge and belief."
+            </p>
+            <div class="signature-block">
+              <span class="sig-name">Sriram.S</span>
+              <span class="sig-date">Date: 27-07-2026</span>
+            </div>
+            
+            <hr class="form-divider">
+            
+            <h4 class="quick-mail-title">Send a Quick Message</h4>
+            <form id="contact-form" class="quick-contact-form" onsubmit="return false;">
+              <div class="form-row">
+                <div class="input-group">
+                  <input type="text" id="form-name" required placeholder=" ">
+                  <label for="form-name">Name</label>
+                </div>
+                <div class="input-group">
+                  <input type="email" id="form-email" required placeholder=" ">
+                  <label for="form-email">Email</label>
+                </div>
+              </div>
+              <div class="input-group">
+                <textarea id="form-msg" rows="4" required placeholder=" "></textarea>
+                <label for="form-msg">Your Message</label>
+              </div>
+              <div class="form-actions-row">
+                <button type="button" id="send-whatsapp-btn" class="btn btn-whatsapp">Send via WhatsApp <i class="fa-brands fa-whatsapp"></i></button>
+                <button type="button" id="send-email-btn" class="btn btn-primary">Send via Email <i class="fa-regular fa-envelope"></i></button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="footer-container">
+      <p class="copyright">&copy; 2026 SRIRAM.S. All Rights Reserved.</p>
+      <p class="footer-note">Handcrafted with <i class="fa-solid fa-heart heart-icon"></i> using HTML & Modern Green CSS.</p>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
